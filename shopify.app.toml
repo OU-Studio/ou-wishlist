@@ -21,3 +21,6 @@ redirect_urls = [ "https://studio-ore-quote.up.railway.app/auth/callback" ]
 url = "https://studio-ore-quote.up.railway.app"
 subpath = "quote"
 prefix = "apps"
+
+[network_access]
+allowed_sources = []
